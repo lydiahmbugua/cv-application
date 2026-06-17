@@ -1,0 +1,138 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Lato:wght@400;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #e8dcc8;
+  font-family: "Lato", sans-serif;
+  min-height: 100vh;
+  padding: 32px 16px;
+}
+
+.cv-container {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.section-card {
+  background: #fff8f0;
+  border: 1.5px solid #d4a574;
+  border-radius: 12px;
+  padding: 24px 28px;
+}
+
+.section-title {
+  font-family: "Playfair Display", serif;
+  font-size: 13px;
+  color: #6b7c3e;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 1.5px solid #d4a574;
+  padding-bottom: 6px;
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  font-size: 11px;
+  color: #8b5e3c;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+input {
+  width: 100%;
+  background: #e8dcc8;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 14px;
+  color: #2c1810;
+  margin-bottom: 12px;
+  font-family: "Lato", sans-serif;
+  outline: none;
+}
+
+.btn-submit {
+  background: #6b7c3e;
+  color: #e8dcc8;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 20px;
+  font-size: 13px;
+  cursor: pointer;
+  font-family: "Lato", sans-serif;
+  margin-right: 8px;
+  margin-top: 8px;
+}
+
+.btn-edit {
+  background: #8b5e3c;
+  color: #e8dcc8;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 20px;
+  font-size: 13px;
+  cursor: pointer;
+  font-family: "Lato", sans-serif;
+}
+
+.display-name {
+  font-family: "Playfair Display", serif;
+  font-size: 24px;
+  color: #2c1810;
+  margin-bottom: 4px;
+}
+
+.display-text {
+  color: #8b5e3c;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.display-date {
+  color: #aaa;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+ul {
+  padding-left: 16px;
+  color: #4a3728;
+  font-size: 14px;
+}
+
+li {
+  margin-bottom: 4px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #4a3728;
+  margin-bottom: 4px;
+}
+
+.btn-delete {
+  border: none;
+  cursor: pointer;
+  color: #8b5e3c;
+  padding: 0 0 0 8px;
+  vertical-align: middle;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.btn-delete:hover {
+  color: #2c1810;
+}
